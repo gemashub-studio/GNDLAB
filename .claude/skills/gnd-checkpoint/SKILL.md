@@ -28,6 +28,11 @@ Bila tugas menghasilkan **prosedur yang bisa diulang** (cara uji, cara render, p
 - Prosedur baru yang tidak cocok di skill mana pun → buat skill baru `gnd-<topik>/SKILL.md` (frontmatter `name` + `description`
   yang menyebut kapan dipakai). Isi = langkah konkret + jebakan, bukan riwayat.
 
+## 3b. Second brain MADYS (owner 2026-12-02, wajib)
+- Temuan/riset/skill/keputusan yang berguna **lintas proyek** → `python D:/MADYS/06-rag/madys.py add <kind> "judul" --project gemasSTUDIO …`
+  (FND/DEC tetap di repo ini; MADYS mengindeksnya otomatis).
+- `python D:/MADYS/06-rag/madys.py doctor` harus semua OK, lalu commit di `D:/MADYS` (`git -C D:/MADYS add -A && git -C D:/MADYS commit -m "..."`).
+
 ## 4. Commit = checkpoint
 - `git add` hanya berkas yang memang diubah tugas ini (jangan ikutkan `apps/web/next-env.d.ts` buatan dev server, `.env*`,
   atau perubahan agent lain yang belum jelas). Pesan commit bahasa Indonesia + `(DEC-NNN)`, diakhiri baris

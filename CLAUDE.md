@@ -31,6 +31,10 @@ PGURL=postgresql://postgres@localhost:5432/postgres bash architecture/scripts/ru
 ```
 Di Windows jalankan lewat Git Bash atau WSL (butuh Python 3; uji database butuh PostgreSQL 16 + psql).
 
+## Second brain owner: MADYS (permintaan owner 2026-12-02)
+- `D:/MADYS` adalah second brain lintas proyek (aturan di `~/.claude/CLAUDE.md`, skill global `madys`). Ia mengindeks `brain/`, `architecture/logs/`, riset, dan skill repo ini langsung.
+- Tetap tulis FND/DEC di repo ini; temuan/riset/skill yang berguna lintas proyek → juga `python D:/MADYS/06-rag/madys.py add …`. Cari dulu dengan `madys.py search` sebelum riset.
+
 ## Checkpoint & skill (permintaan owner 2026-10-21)
 - **Setiap tugas selesai → jalankan skill `gnd-checkpoint`** (`.claude/skills/gnd-checkpoint/SKILL.md`): log DEC, temuan FND di `brain/findings.md`, entri `brain/sessions.md`, perbarui/buat skill bila ada prosedur yang bisa diulang, `run_all_checks`, lalu commit sebagai checkpoint.
 - Skill proyek lain: `gnd-pptx-design` (laporan PPTX/DOCX), `gnd-e2e-verify` (Playwright port 3210), `gnd-voice-ai` (suara & Lab AI).

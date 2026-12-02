@@ -275,3 +275,10 @@
 ## 2026-11-07 · Claude (sesi cloud) — Revisi Laporan Belanja
 - DEC-145. Uji: typecheck 0; unit 160/74/199 (19 skip; +revisi belanja); next build lulus; E2E belanja-revisi 1/1 (baru) + laporan belanja lama 1/1.
 - Push GitHub pulih (DEC-143 & DEC-144 naik di 1d8d433). MENUNGGU sebelum deploy: migrasi Supabase daily_report (DEC-144) + izin tim Vercel.
+
+## 2026-12-02 · Claude (laptop owner) — Second brain MADYS
+- Owner (sketsa tangan): second brain di folder `D:/MADYS` sesuai spek laptop; wajib update tiap temuan/skill/riset; perbarui cara kerja. DEC-146.
+- `D:/MADYS` (git sendiri): 01-who-am-i, 02-corpus (proyek/temuan/riset/skill/keputusan + cermin memori Claude), 03-learn-path, 04-lineage, 05-agi, 06-rag/madys.py (FTS5 + vektor e5-small ONNX di C:, stemmer Indonesia, sinonim.json, uji mutu eval.json 16/16).
+- Laptop: i5-6300U 2 core, RAM 7,9 GB, tanpa GPU, D: sisa 2,6 GB → tanpa LLM lokal.
+- Integrasi: `~/.claude/CLAUDE.md`, skill global `madys`, hook SessionStart/PostToolUse. gnd-checkpoint langkah 3b.
+- Catatan: checkout laptop sempat tertinggal 19 commit dari GitHub (DEC-134..145 dari sesi cloud); commit MADYS di-rebase dan nomornya diganti DEC-134 → DEC-146. Sebelum kerja di laptop: `git pull` dulu.
